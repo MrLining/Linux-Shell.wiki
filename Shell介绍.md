@@ -1,8 +1,6 @@
 ##简述
 Shell 是一种具备特殊功能的程序，他提供了用户与内核进行交互操作的一种接口。她接收用户输入的命令，并把它送入内核去执行。内核是Linux系统的心脏，从开机自检时就驻留在计算机的内存中，直到计算机关闭为止，而用户的应用程序存储在计算机的硬盘上，仅当需要时才被调入内存。Shell是一种应用程序，当用户登录Linux系统时，Shell就会被调入内存执行。Shell独立于内核，它是连接内核和应用程序的桥梁，并由输入设备读取命令，再将其转为计算机可以理解的机械码，Linux内核才能执行该命令。Shell在Linux系统中的位置，如下图：
-![enter image description here](http://bizfe.meilishuo.com/md-imgs/941fdce2c97499a267e5da34e195dbbf.png "91747CFA-6C54-410A-AEEA-392E7509C391")
-
-![enter image description here](http://bizfe.meilishuo.com/md-imgs/941fdce2c97499a267e5da34e195dbbf.png)
+![图例](http://bizfe.meilishuo.com/md-imgs/941fdce2c97499a267e5da34e195dbbf.png "91747CFA-6C54-410A-AEEA-392E7509C391")
 
 简单点说：在登录到注销期间，输入的每个命令都会经常解译及执行，而这个负责的机制就是Shell.
 
